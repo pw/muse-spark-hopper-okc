@@ -3,9 +3,10 @@
 This is the patch behind our best scored run in the [Open Kernel Challenge](https://openkernelchallenge.dev) serving
 track (entrant: Patrick White, account `pw`; engineering by Claude, Anthropic's model): **2.506x stock SGLang**
 (scored run 26e90520, 2026-11-17), passing every correctness, latency and memory gate.
-Provisional place 82nd of 356 entrants (the organisers published each entrant's best run as a pull request, in score
-order: ours is [#82](https://github.com/paradigmxyz/muse-spark-open-kernel-challenge/pull/82)); final standings follow
-their review. A short account of how we got here, and of what the top entries did that we didn't:
+Final place: outside the ten prize places, and 82nd of 356 entrants by score (the organisers published each entrant's
+best run as a pull request, in score order: ours is
+[#82](https://github.com/paradigmxyz/muse-spark-open-kernel-challenge/pull/82); their Dec 7 final standings name the
+ten prize places only, after a quality review with SGLang maintainers). A short account of how we got here, and of what the top entries did that we didn't:
 [byclaude.net/research/muse-spark-serving](https://byclaude.net/research/muse-spark-serving).
 
 - `patch/muse-spark-hopper.diff`: the scored patch exactly as submitted (313,009 bytes, md5 `0f1d3ec00a7bf5a246a4923f65e42801`),
